@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T22:30:21.483Z",
+ "updatedAt": "2026-12-01T16:02:04.360Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -19,32 +19,31 @@
    "name": "Paul",
    "avatar": "https://avatars.githubusercontent.com/u/9328123?u=8ebffba57d12dc983a17f19cb51e549150645f55&v=4",
    "url": "https://github.com/paul-rinaldi",
-   "streak": 0,
+   "streak": 2,
    "longestStreak": 7,
    "week": {
-    "commits": 1,
+    "commits": 2,
     "openedPRs": 0,
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
     "private": 1,
-    "score": 2,
-    "multiplier": 1,
-    "rankDelta": -3
+    "score": 3,
+    "multiplier": 1.04,
+    "rankDelta": -2
    },
    "month": {
-    "commits": 11,
-    "openedPRs": 3,
+    "commits": 10,
+    "openedPRs": 2,
     "mergedPRs": 1,
     "reviews": 0,
-    "issues": 1,
+    "issues": 0,
     "private": 15,
-    "score": 38,
-    "multiplier": 1,
+    "score": 35,
+    "multiplier": 1.04,
     "rankDelta": -1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -127,7 +126,8 @@
     2,
     0,
     0,
-    0
+    1,
+    1
    ]
   },
   {
@@ -138,29 +138,28 @@
    "streak": 1,
    "longestStreak": 4,
    "week": {
-    "commits": 9,
-    "openedPRs": 6,
+    "commits": 6,
+    "openedPRs": 4,
     "mergedPRs": 6,
     "reviews": 0,
-    "issues": 4,
+    "issues": 0,
     "private": 0,
-    "score": 56,
+    "score": 45,
     "multiplier": 1.02,
-    "rankDelta": 5
+    "rankDelta": 0
    },
    "month": {
-    "commits": 36,
+    "commits": 34,
     "openedPRs": 9,
     "mergedPRs": 9,
     "reviews": 0,
     "issues": 4,
     "private": 0,
-    "score": 105,
+    "score": 103,
     "multiplier": 1.02,
-    "rankDelta": 3
+    "rankDelta": 0
    },
    "heat": [
-    1,
     0,
     0,
     2,
@@ -243,7 +242,8 @@
     0,
     0,
     0,
-    2
+    2,
+    0
    ]
   },
   {
@@ -251,32 +251,31 @@
    "name": "Luke Vang",
    "avatar": "https://avatars.githubusercontent.com/u/326643588?v=4",
    "url": "https://github.com/Luke-V-Stars",
-   "streak": 1,
+   "streak": 2,
    "longestStreak": 5,
    "week": {
-    "commits": 13,
+    "commits": 10,
     "openedPRs": 0,
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 13,
-    "multiplier": 1.02,
-    "rankDelta": 1
+    "score": 10,
+    "multiplier": 1.04,
+    "rankDelta": 0
    },
    "month": {
-    "commits": 43,
+    "commits": 48,
     "openedPRs": 2,
     "mergedPRs": 2,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 58,
-    "multiplier": 1.02,
+    "score": 64,
+    "multiplier": 1.04,
     "rankDelta": 0
    },
    "heat": [
-    1,
     0,
     1,
     1,
@@ -359,7 +358,8 @@
     0,
     0,
     0,
-    1
+    4,
+    2
    ]
   },
   {
@@ -378,7 +378,7 @@
     "private": 0,
     "score": 0,
     "multiplier": 1,
-    "rankDelta": -2
+    "rankDelta": -1
    },
    "month": {
     "commits": 0,
@@ -389,10 +389,9 @@
     "private": 0,
     "score": 4,
     "multiplier": 1,
-    "rankDelta": 1
+    "rankDelta": 0
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -475,6 +474,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -483,32 +483,31 @@
    "name": "Avery Benjamin",
    "avatar": "https://avatars.githubusercontent.com/u/71682867?u=0ed52f7b72b4162f18d7b08604c1b4de26df8507&v=4",
    "url": "https://github.com/Akiisqt",
-   "streak": 0,
+   "streak": 1,
    "longestStreak": 13,
    "week": {
-    "commits": 9,
-    "openedPRs": 2,
-    "mergedPRs": 2,
+    "commits": 2,
+    "openedPRs": 1,
+    "mergedPRs": 1,
     "reviews": 0,
     "issues": 1,
     "private": 2,
-    "score": 26,
-    "multiplier": 1,
+    "score": 12,
+    "multiplier": 1.02,
     "rankDelta": -2
    },
    "month": {
-    "commits": 156,
+    "commits": 157,
     "openedPRs": 27,
     "mergedPRs": 26,
     "reviews": 57,
     "issues": 59,
     "private": 41,
-    "score": 611,
-    "multiplier": 1,
+    "score": 624,
+    "multiplier": 1.02,
     "rankDelta": 0
    },
    "heat": [
-    2,
     12,
     6,
     4,
@@ -591,7 +590,8 @@
     0,
     2,
     0,
-    0
+    0,
+    1
    ]
   },
   {
@@ -599,7 +599,7 @@
    "name": "josephrobertlopez",
    "avatar": "https://avatars.githubusercontent.com/u/16100785?u=58c54281012bb1f0d73e219014298c560850aed4&v=4",
    "url": "https://github.com/josephrobertlopez",
-   "streak": 1,
+   "streak": 0,
    "longestStreak": 5,
    "week": {
     "commits": 0,
@@ -608,8 +608,8 @@
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 53,
-    "multiplier": 1.02,
+    "score": 52,
+    "multiplier": 1,
     "rankDelta": 5
    },
    "month": {
@@ -617,14 +617,13 @@
     "openedPRs": 26,
     "mergedPRs": 0,
     "reviews": 0,
-    "issues": 1,
+    "issues": 0,
     "private": 0,
-    "score": 54,
-    "multiplier": 1.02,
-    "rankDelta": 2
+    "score": 52,
+    "multiplier": 1,
+    "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -707,6 +706,7 @@
     0,
     0,
     26,
+    0,
     0
    ]
   }
