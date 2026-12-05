@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T02:53:27.065Z",
+ "updatedAt": "2026-12-05T11:53:42.558Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -483,7 +483,7 @@
    "name": "Avery Benjamin",
    "avatar": "https://avatars.githubusercontent.com/u/71682867?u=0ed52f7b72b4162f18d7b08604c1b4de26df8507&v=4",
    "url": "https://github.com/Akiisqt",
-   "streak": 0,
+   "streak": 4,
    "longestStreak": 13,
    "week": {
     "commits": 5,
@@ -491,9 +491,9 @@
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 1,
-    "private": 4,
-    "score": 12,
-    "multiplier": 1,
+    "private": 6,
+    "score": 15,
+    "multiplier": 1.08,
     "rankDelta": -3
    },
    "month": {
@@ -502,9 +502,9 @@
     "mergedPRs": 26,
     "reviews": 57,
     "issues": 59,
-    "private": 42,
-    "score": 617,
-    "multiplier": 1,
+    "private": 44,
+    "score": 669,
+    "multiplier": 1.08,
     "rankDelta": 0
    },
    "heat": [
@@ -590,7 +590,7 @@
     5,
     2,
     2,
-    0,
+    2,
     0
    ]
   },
