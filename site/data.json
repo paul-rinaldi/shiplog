@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T14:45:48.679Z",
+ "updatedAt": "2026-12-13T05:57:08.418Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -19,7 +19,7 @@
    "name": "Paul",
    "avatar": "https://avatars.githubusercontent.com/u/9328123?u=8ebffba57d12dc983a17f19cb51e549150645f55&v=4",
    "url": "https://github.com/paul-rinaldi",
-   "streak": 1,
+   "streak": 0,
    "longestStreak": 7,
    "week": {
     "commits": 0,
@@ -29,7 +29,7 @@
     "issues": 0,
     "private": 1,
     "score": 1,
-    "multiplier": 1.02,
+    "multiplier": 1,
     "rankDelta": 4
    },
    "month": {
@@ -39,12 +39,11 @@
     "reviews": 0,
     "issues": 0,
     "private": 16,
-    "score": 36,
-    "multiplier": 1.02,
+    "score": 35,
+    "multiplier": 1,
     "rankDelta": 1
    },
    "heat": [
-    0,
     1,
     0,
     0,
@@ -127,6 +126,7 @@
     0,
     0,
     1,
+    0,
     0
    ]
   },
@@ -153,11 +153,11 @@
     "openedPRs": 7,
     "mergedPRs": 7,
     "reviews": 0,
-    "issues": 4,
+    "issues": 0,
     "private": 0,
-    "score": 66,
+    "score": 62,
     "multiplier": 1,
-    "rankDelta": 0
+    "rankDelta": -1
    },
    "heat": [
     0,
@@ -178,7 +178,6 @@
     0,
     0,
     0,
-    3,
     0,
     0,
     0,
@@ -224,7 +223,7 @@
     0,
     0,
     0,
-    9,
+    5,
     8,
     0,
     0,
@@ -234,6 +233,7 @@
     2,
     3,
     2,
+    0,
     0,
     0,
     0,
@@ -273,7 +273,7 @@
     "private": 0,
     "score": 35,
     "multiplier": 1,
-    "rankDelta": -2
+    "rankDelta": -1
    },
    "heat": [
     0,
@@ -290,23 +290,22 @@
     0,
     0,
     0,
-    0,
     3,
     0,
     3,
-    1,
     0,
     0,
     0,
     0,
     0,
     0,
-    0,
-    1,
     0,
     0,
     1,
-    2,
+    0,
+    0,
+    0,
+    0,
     3,
     0,
     0,
@@ -356,6 +355,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -410,7 +410,6 @@
     0,
     0,
     0,
-    6,
     0,
     0,
     0,
@@ -454,6 +453,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -508,7 +508,6 @@
     "rankDelta": 0
    },
    "heat": [
-    1,
     2,
     13,
     6,
@@ -591,6 +590,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -624,7 +624,6 @@
     "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     0,
     17,
@@ -699,6 +698,7 @@
     0,
     0,
     3,
+    0,
     0,
     0,
     0,
