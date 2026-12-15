@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T13:58:53.182Z",
+ "updatedAt": "2026-12-15T11:59:41.398Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -30,7 +30,7 @@
     "private": 1,
     "score": 1,
     "multiplier": 1,
-    "rankDelta": 4
+    "rankDelta": 3
    },
    "month": {
     "commits": 10,
@@ -44,7 +44,6 @@
     "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     4,
     0,
@@ -127,6 +126,7 @@
     1,
     0,
     0,
+    0,
     0
    ]
   },
@@ -135,32 +135,31 @@
    "name": "Fernando Gamboa",
    "avatar": "https://avatars.githubusercontent.com/u/326639689?v=4",
    "url": "https://github.com/fgamboa-stars",
-   "streak": 0,
+   "streak": 1,
    "longestStreak": 4,
    "week": {
-    "commits": 0,
-    "openedPRs": 0,
-    "mergedPRs": 0,
+    "commits": 2,
+    "openedPRs": 1,
+    "mergedPRs": 1,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 0,
-    "multiplier": 1,
-    "rankDelta": -3
+    "score": 9,
+    "multiplier": 1.02,
+    "rankDelta": 1
    },
    "month": {
-    "commits": 13,
-    "openedPRs": 7,
-    "mergedPRs": 7,
+    "commits": 15,
+    "openedPRs": 8,
+    "mergedPRs": 8,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 62,
-    "multiplier": 1,
-    "rankDelta": -1
+    "score": 72,
+    "multiplier": 1.02,
+    "rankDelta": 0
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -202,7 +201,7 @@
     4,
     0,
     4,
-    6,
+    7,
     7,
     3,
     0,
@@ -243,6 +242,7 @@
     0,
     0,
     0,
+    3,
     0
    ]
   },
@@ -262,7 +262,7 @@
     "private": 0,
     "score": 1,
     "multiplier": 1,
-    "rankDelta": 0
+    "rankDelta": -2
    },
    "month": {
     "commits": 35,
@@ -276,7 +276,6 @@
     "rankDelta": -1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -359,6 +358,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -430,7 +430,6 @@
     0,
     0,
     0,
-    0,
     1,
     2,
     0,
@@ -452,6 +451,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -494,7 +494,7 @@
     "private": 1,
     "score": 1,
     "multiplier": 1,
-    "rankDelta": 0
+    "rankDelta": -1
    },
    "month": {
     "commits": 160,
@@ -502,13 +502,12 @@
     "mergedPRs": 26,
     "reviews": 57,
     "issues": 57,
-    "private": 22,
-    "score": 594,
+    "private": 21,
+    "score": 593,
     "multiplier": 1,
     "rankDelta": 0
    },
    "heat": [
-    13,
     6,
     3,
     10,
@@ -591,6 +590,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -621,10 +621,9 @@
     "private": 0,
     "score": 63,
     "multiplier": 1,
-    "rankDelta": 1
+    "rankDelta": 0
    },
    "heat": [
-    0,
     17,
     0,
     8,
@@ -697,6 +696,7 @@
     0,
     0,
     3,
+    0,
     0,
     0,
     0,
