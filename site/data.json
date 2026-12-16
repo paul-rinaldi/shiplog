@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T11:59:41.398Z",
+ "updatedAt": "2026-12-16T05:55:38.188Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -30,7 +30,7 @@
     "private": 1,
     "score": 1,
     "multiplier": 1,
-    "rankDelta": 3
+    "rankDelta": 2
    },
    "month": {
     "commits": 10,
@@ -44,7 +44,6 @@
     "rankDelta": 1
    },
    "heat": [
-    0,
     4,
     0,
     0,
@@ -127,6 +126,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -135,7 +135,7 @@
    "name": "Fernando Gamboa",
    "avatar": "https://avatars.githubusercontent.com/u/326639689?v=4",
    "url": "https://github.com/fgamboa-stars",
-   "streak": 1,
+   "streak": 0,
    "longestStreak": 4,
    "week": {
     "commits": 2,
@@ -145,8 +145,8 @@
     "issues": 0,
     "private": 0,
     "score": 9,
-    "multiplier": 1.02,
-    "rankDelta": 1
+    "multiplier": 1,
+    "rankDelta": 0
    },
    "month": {
     "commits": 15,
@@ -155,12 +155,11 @@
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 72,
-    "multiplier": 1.02,
-    "rankDelta": 0
+    "score": 71,
+    "multiplier": 1,
+    "rankDelta": -1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -243,6 +242,7 @@
     0,
     0,
     3,
+    0,
     0
    ]
   },
@@ -254,29 +254,28 @@
    "streak": 0,
    "longestStreak": 5,
    "week": {
-    "commits": 1,
+    "commits": 0,
     "openedPRs": 0,
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 1,
+    "score": 0,
     "multiplier": 1,
-    "rankDelta": -2
+    "rankDelta": 0
    },
    "month": {
-    "commits": 35,
+    "commits": 32,
     "openedPRs": 0,
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 35,
+    "score": 32,
     "multiplier": 1,
     "rankDelta": -1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -359,6 +358,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -429,7 +429,6 @@
     0,
     0,
     0,
-    0,
     1,
     2,
     0,
@@ -451,6 +450,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -491,24 +491,23 @@
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
-    "private": 1,
-    "score": 1,
+    "private": 0,
+    "score": 0,
     "multiplier": 1,
-    "rankDelta": -1
+    "rankDelta": -3
    },
    "month": {
     "commits": 160,
-    "openedPRs": 27,
-    "mergedPRs": 26,
+    "openedPRs": 25,
+    "mergedPRs": 25,
     "reviews": 57,
     "issues": 57,
     "private": 21,
-    "score": 593,
+    "score": 584,
     "multiplier": 1,
     "rankDelta": 0
    },
    "heat": [
-    6,
     3,
     10,
     2,
@@ -591,6 +590,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -599,32 +599,31 @@
    "name": "josephrobertlopez",
    "avatar": "https://avatars.githubusercontent.com/u/16100785?u=58c54281012bb1f0d73e219014298c560850aed4&v=4",
    "url": "https://github.com/josephrobertlopez",
-   "streak": 0,
+   "streak": 1,
    "longestStreak": 5,
    "week": {
-    "commits": 0,
-    "openedPRs": 0,
-    "mergedPRs": 0,
+    "commits": 2,
+    "openedPRs": 2,
+    "mergedPRs": 2,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 0,
-    "multiplier": 1,
-    "rankDelta": -2
-   },
-   "month": {
-    "commits": 0,
-    "openedPRs": 29,
-    "mergedPRs": 1,
-    "reviews": 0,
-    "issues": 0,
-    "private": 0,
-    "score": 63,
-    "multiplier": 1,
+    "score": 16,
+    "multiplier": 1.02,
     "rankDelta": 0
    },
+   "month": {
+    "commits": 2,
+    "openedPRs": 31,
+    "mergedPRs": 3,
+    "reviews": 0,
+    "issues": 0,
+    "private": 0,
+    "score": 81,
+    "multiplier": 1.02,
+    "rankDelta": 1
+   },
    "heat": [
-    17,
     0,
     8,
     0,
@@ -707,6 +706,7 @@
     0,
     0,
     0,
+    4,
     0
    ]
   }
