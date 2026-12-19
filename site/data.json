@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:31:30.112Z",
+ "updatedAt": "2026-12-19T05:06:59.782Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -27,24 +27,23 @@
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
-    "private": 1,
-    "score": 1,
+    "private": 0,
+    "score": 0,
     "multiplier": 1,
-    "rankDelta": 0
+    "rankDelta": -4
    },
    "month": {
-    "commits": 10,
+    "commits": 9,
     "openedPRs": 2,
     "mergedPRs": 1,
     "reviews": 0,
     "issues": 0,
-    "private": 16,
-    "score": 35,
+    "private": 15,
+    "score": 33,
     "multiplier": 1,
-    "rankDelta": 1
+    "rankDelta": 0
    },
    "heat": [
-    0,
     1,
     11,
     4,
@@ -127,6 +126,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -146,7 +146,7 @@
     "private": 0,
     "score": 9,
     "multiplier": 1,
-    "rankDelta": 3
+    "rankDelta": 2
    },
    "month": {
     "commits": 15,
@@ -160,7 +160,6 @@
     "rankDelta": -1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -243,6 +242,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -273,10 +273,9 @@
     "private": 0,
     "score": 32,
     "multiplier": 1,
-    "rankDelta": -1
+    "rankDelta": 0
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -359,6 +358,7 @@
     0,
     1,
     0,
+    0,
     0
    ]
   },
@@ -378,7 +378,7 @@
     "private": 0,
     "score": 0,
     "multiplier": 1,
-    "rankDelta": 0
+    "rankDelta": -1
    },
    "month": {
     "commits": 0,
@@ -426,7 +426,6 @@
     0,
     0,
     0,
-    0,
     1,
     2,
     0,
@@ -448,6 +447,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -494,7 +494,7 @@
     "private": 2,
     "score": 2,
     "multiplier": 1,
-    "rankDelta": -1
+    "rankDelta": 0
    },
    "month": {
     "commits": 160,
@@ -502,13 +502,12 @@
     "mergedPRs": 25,
     "reviews": 57,
     "issues": 57,
-    "private": 20,
-    "score": 583,
+    "private": 19,
+    "score": 582,
     "multiplier": 1,
     "rankDelta": 0
    },
    "heat": [
-    2,
     1,
     1,
     0,
@@ -591,6 +590,7 @@
     0,
     2,
     0,
+    0,
     0
    ]
   },
@@ -610,7 +610,7 @@
     "private": 0,
     "score": 16,
     "multiplier": 1,
-    "rankDelta": 0
+    "rankDelta": 5
    },
    "month": {
     "commits": 2,
@@ -624,7 +624,6 @@
     "rankDelta": 1
    },
    "heat": [
-    0,
     1,
     0,
     0,
@@ -705,6 +704,7 @@
     0,
     0,
     4,
+    0,
     0,
     0,
     0
