@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T05:35:21.418Z",
+ "updatedAt": "2026-12-21T22:37:32.223Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -599,28 +599,28 @@
    "name": "josephrobertlopez",
    "avatar": "https://avatars.githubusercontent.com/u/16100785?u=58c54281012bb1f0d73e219014298c560850aed4&v=4",
    "url": "https://github.com/josephrobertlopez",
-   "streak": 0,
+   "streak": 1,
    "longestStreak": 5,
    "week": {
-    "commits": 2,
-    "openedPRs": 2,
-    "mergedPRs": 2,
-    "reviews": 0,
-    "issues": 0,
-    "private": 0,
-    "score": 16,
-    "multiplier": 1,
-    "rankDelta": 5
-   },
-   "month": {
-    "commits": 2,
-    "openedPRs": 31,
+    "commits": 4,
+    "openedPRs": 3,
     "mergedPRs": 3,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 79,
-    "multiplier": 1,
+    "score": 26,
+    "multiplier": 1.02,
+    "rankDelta": 5
+   },
+   "month": {
+    "commits": 4,
+    "openedPRs": 32,
+    "mergedPRs": 4,
+    "reviews": 0,
+    "issues": 0,
+    "private": 0,
+    "score": 90,
+    "multiplier": 1.02,
     "rankDelta": 0
    },
    "heat": [
@@ -707,7 +707,7 @@
     0,
     0,
     0,
-    0
+    4
    ]
   }
  ]
