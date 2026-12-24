@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:57:27.657Z",
+ "updatedAt": "2026-12-24T01:26:37.926Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -30,7 +30,7 @@
     "private": 0,
     "score": 0,
     "multiplier": 1,
-    "rankDelta": -1
+    "rankDelta": 2
    },
    "month": {
     "commits": 2,
@@ -44,7 +44,6 @@
     "rankDelta": -1
    },
    "heat": [
-    0,
     4,
     1,
     0,
@@ -127,6 +126,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -146,21 +146,20 @@
     "private": 0,
     "score": 0,
     "multiplier": 1,
-    "rankDelta": -3
+    "rankDelta": -1
    },
    "month": {
-    "commits": 15,
-    "openedPRs": 8,
+    "commits": 12,
+    "openedPRs": 6,
     "mergedPRs": 8,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 71,
+    "score": 64,
     "multiplier": 1,
     "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -243,6 +242,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -254,29 +254,28 @@
    "streak": 0,
    "longestStreak": 5,
    "week": {
-    "commits": 1,
+    "commits": 0,
     "openedPRs": 0,
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 1,
+    "score": 0,
     "multiplier": 1,
-    "rankDelta": 2
+    "rankDelta": 1
    },
    "month": {
-    "commits": 32,
+    "commits": 24,
     "openedPRs": 0,
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 32,
+    "score": 24,
     "multiplier": 1,
     "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -359,6 +358,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -378,7 +378,7 @@
     "private": 0,
     "score": 0,
     "multiplier": 1,
-    "rankDelta": 0
+    "rankDelta": 1
    },
    "month": {
     "commits": 0,
@@ -421,7 +421,6 @@
     0,
     0,
     0,
-    0,
     1,
     2,
     0,
@@ -443,6 +442,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -491,24 +491,23 @@
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
-    "private": 2,
-    "score": 2,
+    "private": 0,
+    "score": 0,
     "multiplier": 1,
-    "rankDelta": 2
+    "rankDelta": -3
    },
    "month": {
-    "commits": 14,
-    "openedPRs": 2,
-    "mergedPRs": 2,
+    "commits": 6,
+    "openedPRs": 1,
+    "mergedPRs": 1,
     "reviews": 0,
     "issues": 1,
     "private": 11,
-    "score": 40,
+    "score": 25,
     "multiplier": 1,
     "rankDelta": -2
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -591,6 +590,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -624,7 +624,6 @@
     "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -706,6 +705,7 @@
     0,
     0,
     4,
+    0,
     0,
     0
    ]
