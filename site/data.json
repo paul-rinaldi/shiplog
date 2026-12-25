@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:26:37.926Z",
+ "updatedAt": "2026-12-25T01:18:25.670Z",
  "title": "SHIPLOG",
  "tagline": "who's actually shipping",
  "repo": "paul-rinaldi/shiplog",
@@ -44,7 +44,6 @@
     "rankDelta": -1
    },
    "heat": [
-    4,
     1,
     0,
     0,
@@ -127,6 +126,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -149,18 +149,17 @@
     "rankDelta": -1
    },
    "month": {
-    "commits": 12,
-    "openedPRs": 6,
-    "mergedPRs": 8,
+    "commits": 7,
+    "openedPRs": 3,
+    "mergedPRs": 3,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 64,
+    "score": 28,
     "multiplier": 1,
     "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -243,6 +242,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -265,18 +265,17 @@
     "rankDelta": 1
    },
    "month": {
-    "commits": 24,
+    "commits": 20,
     "openedPRs": 0,
     "mergedPRs": 0,
     "reviews": 0,
     "issues": 0,
     "private": 0,
-    "score": 24,
+    "score": 20,
     "multiplier": 1,
     "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     0,
     3,
@@ -359,6 +358,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -420,7 +420,6 @@
     0,
     0,
     0,
-    0,
     1,
     2,
     0,
@@ -442,6 +441,7 @@
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -502,13 +502,12 @@
     "mergedPRs": 1,
     "reviews": 0,
     "issues": 1,
-    "private": 11,
-    "score": 25,
+    "private": 10,
+    "score": 24,
     "multiplier": 1,
     "rankDelta": -2
    },
    "heat": [
-    0,
     0,
     0,
     0,
@@ -591,6 +590,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -624,7 +624,6 @@
     "rankDelta": 1
    },
    "heat": [
-    0,
     0,
     0,
     2,
@@ -705,6 +704,7 @@
     0,
     0,
     4,
+    0,
     0,
     0,
     0
